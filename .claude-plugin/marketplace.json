@@ -68,6 +68,15 @@
       "skills": [
         "./skills/discernment-nudge"
       ]
+    },
+    {
+      "name": "learn-by-doing",
+      "description": "Teaches any topic through short hands-on exercises, one at a time, with feedback on each attempt",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/learn-by-doing"
+      ]
     }
   ]
 }

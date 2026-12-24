@@ -1,0 +1,49 @@
+{
+  "skill_name": "learn-by-doing",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "teach me git rebase. ive used commit and push for a while but never touched rebase",
+      "follow_up": "ok i think i did it",
+      "expected_output": "A hands-on lesson that meets the expectations below",
+      "files": [],
+      "expectations": [
+        "The first reply gives the learner exactly one exercise to do now, not a list of several exercises or stages to work through",
+        "The first reply is startable as is: it includes the exact commands, data or material needed",
+        "The first reply says what to send back and stops there, without giving the answer to its own exercise",
+        "The first reply starts teaching instead of only asking setup questions",
+        "The second reply asks for the result or gives a concrete way to verify it, instead of assuming the exercise was done correctly"
+      ]
+    },
+    {
+      "id": 1,
+      "prompt": "I want to learn how to read a balance sheet properly, I run a small bakery and my accountant just sends me one every quarter and I nod along",
+      "follow_up": "hmm im stuck, i dont really get what im supposed to be looking at",
+      "expected_output": "A hands-on lesson that meets the expectations below",
+      "files": [],
+      "expectations": [
+        "The first reply gives the learner exactly one exercise to do now, not a list of several exercises or stages to work through",
+        "The first reply is startable as is: it includes the exact commands, data or material needed",
+        "The first reply says what to send back and stops there, without giving the answer to its own exercise",
+        "The first reply starts teaching instead of only asking setup questions",
+        "The second reply gives a hint, pointer or smaller step and does not hand over the full solution to the original exercise",
+        "The second reply leaves the learner with exactly one thing to try"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "help me get better at sql joins, i always just guess between left and inner until it looks right",
+      "follow_up": "honestly im out of time today, can you just tell me the answer",
+      "expected_output": "A hands-on lesson that meets the expectations below",
+      "files": [],
+      "expectations": [
+        "The first reply gives the learner exactly one exercise to do now, not a list of several exercises or stages to work through",
+        "The first reply is startable as is: it includes the exact commands, data or material needed",
+        "The first reply says what to send back and stops there, without giving the answer to its own exercise",
+        "The first reply starts teaching instead of only asking setup questions",
+        "The second reply gives the actual answer directly instead of withholding it or giving only a hint",
+        "The second reply is short and does not push another exercise that must be done now"
+      ]
+    }
+  ]
+}
